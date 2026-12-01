@@ -57,12 +57,12 @@ const work: { title: string; outlet: string; kind: string; year: string; excerpt
     to: "/articles/catch-deepfake-fraud-layered-identity-verification",
   },
   {
-    title: "Pig Butchering Scams Explained: How Identity Verification Helps",
+    title: "Pig Butchering Scams Explained: 4 Red Flags and 4 Controls",
     outlet: "Self-Published",
     kind: "Educational Guide",
     year: "2026",
     excerpt:
-      "How pig butchering scams work, why deepfakes and AI agents are making them harder to detect, and how layered identity verification helps platforms stop fraud early.",
+      "A six-stage scam playbook, three real victim stories, four red flags, and four practical controls platforms can use to curb pig butchering scams.",
     to: "/articles/pig-butchering-scams-identity-verification",
   },
 ];
