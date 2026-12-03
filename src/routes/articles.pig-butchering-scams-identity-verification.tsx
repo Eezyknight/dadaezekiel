@@ -188,7 +188,7 @@ function ArticlePage() {
             <H3>The First Investment</H3>
             <p>
               The scammer shares a professional-looking crypto platform with the target. The platform
-              looks authentic, with real-time price charts, customer support, and even a demo account.
+              looks authentic, with real-time price charts, customer support, and a demo account.
             </p>
             <p>
               After the target makes the first deposit, they withdraw their profit. Scammers do
@@ -219,7 +219,7 @@ function ArticlePage() {
               before the withdrawal can be completed.
             </p>
             <p>
-              However, the demand continues until the victim runs out of money or realizes the
+              The demand continues until the victim runs out of money or realizes the
               investment was fabricated. The scammer then disappears, blocks the victim, or abandons
               the account.
             </p>

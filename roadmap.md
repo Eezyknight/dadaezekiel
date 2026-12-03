@@ -2,4 +2,4 @@
 
 - [x] Update the AML fines article from the revised Google Doc, including its title, wording, and images.
 - [x] Replace the website's SaaS & Cybersecurity naming with SaaS & Finance Writer, and update the home intro and five service descriptions to the supplied copy.
-- [ ] Update the Pig Butchering Scams article, images, and work listings to match the latest Google Doc.
+- [x] Update the Pig Butchering Scams article, images, and work listings to match the latest Google Doc.
