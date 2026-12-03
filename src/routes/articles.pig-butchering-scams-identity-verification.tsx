@@ -61,6 +61,14 @@ function ArticlePage() {
         <article className="mx-auto max-w-3xl px-5 py-16 sm:px-8">
           <p className="eyebrow">Educational Guide · 2026</p>
           <h1 className="display-type mt-4 text-4xl leading-tight sm:text-5xl">{TITLE}</h1>
+          <figure className="mt-8">
+            <img
+              src={pigButcheringImg}
+              alt="Scam symbol on a stern-looking pig"
+              loading="lazy"
+              className="w-full rounded-xl border border-border object-cover"
+            />
+          </figure>
           <p className="mt-5 text-sm text-muted-foreground">
             By Ezekiel Dada
           </p>
@@ -70,15 +78,6 @@ function ArticlePage() {
               A pig butchering scam can start with a simple message on a dating app. But by the time
               money changes hands, it may have passed through multiple platforms.
             </p>
-
-            <figure className="my-12">
-              <img
-                src={pigButcheringImg}
-                alt="Scam symbol on a stern-looking pig"
-                loading="lazy"
-                className="w-full rounded-xl border border-border object-cover"
-              />
-            </figure>
 
             <p>
               The scale of the crime is just too big to ignore. The{" "}
