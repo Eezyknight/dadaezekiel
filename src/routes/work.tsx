@@ -3,6 +3,15 @@ import { Nav } from "@/components/site/Nav";
 
 const work: { title: string; outlet: string; kind: string; year: string; excerpt: string; to?: string; link?: string }[] = [
   {
+    title: "What Is Customer Journey Analytics and How It Impacts Your Business",
+    outlet: "Self-Published",
+    kind: "Product-Focused Blog",
+    year: "2026",
+    excerpt:
+      "A practical guide to customer journey analytics, its business benefits, five implementation questions, and real-world examples from Coca-Cola, Spotify, and Starbucks.",
+    to: "/articles/customer-journey-analytics",
+  },
+  {
     title: "Four AML Fines: What 2025-2026 Enforcement Actions Reveal",
     outlet: "Self-Published",
     kind: "Case Study",
