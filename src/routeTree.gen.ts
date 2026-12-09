@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as WorkRouteImport } from './routes/work'
 import { Route as ArticlesAmlFinesWeakVerificationRouteImport } from './routes/articles.aml-fines-weak-verification'
 import { Route as ArticlesCatchDeepfakeFraudLayeredIdentityVerificationRouteImport } from './routes/articles.catch-deepfake-fraud-layered-identity-verification'
+import { Route as ArticlesCustomerJourneyAnalyticsRouteImport } from './routes/articles.customer-journey-analytics'
 import { Route as ArticlesIsAiGoingToKillSaasRouteImport } from './routes/articles.is-ai-going-to-kill-saas'
 import { Route as ArticlesKnowYourAgentAgenticCommerceRouteImport } from './routes/articles.know-your-agent-agentic-commerce'
 import { Route as ArticlesPigButcheringScamsIdentityVerificationRouteImport } from './routes/articles.pig-butchering-scams-identity-verification'
@@ -39,6 +40,12 @@ const ArticlesCatchDeepfakeFraudLayeredIdentityVerificationRoute =
     path: '/articles/catch-deepfake-fraud-layered-identity-verification',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ArticlesCustomerJourneyAnalyticsRoute =
+  ArticlesCustomerJourneyAnalyticsRouteImport.update({
+    id: '/articles/customer-journey-analytics',
+    path: '/articles/customer-journey-analytics',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ArticlesIsAiGoingToKillSaasRoute =
   ArticlesIsAiGoingToKillSaasRouteImport.update({
     id: '/articles/is-ai-going-to-kill-saas',
@@ -63,6 +70,7 @@ export interface FileRoutesByFullPath {
   '/work': typeof WorkRoute
   '/articles/aml-fines-weak-verification': typeof ArticlesAmlFinesWeakVerificationRoute
   '/articles/catch-deepfake-fraud-layered-identity-verification': typeof ArticlesCatchDeepfakeFraudLayeredIdentityVerificationRoute
+  '/articles/customer-journey-analytics': typeof ArticlesCustomerJourneyAnalyticsRoute
   '/articles/is-ai-going-to-kill-saas': typeof ArticlesIsAiGoingToKillSaasRoute
   '/articles/know-your-agent-agentic-commerce': typeof ArticlesKnowYourAgentAgenticCommerceRoute
   '/articles/pig-butchering-scams-identity-verification': typeof ArticlesPigButcheringScamsIdentityVerificationRoute
@@ -72,6 +80,7 @@ export interface FileRoutesByTo {
   '/work': typeof WorkRoute
   '/articles/aml-fines-weak-verification': typeof ArticlesAmlFinesWeakVerificationRoute
   '/articles/catch-deepfake-fraud-layered-identity-verification': typeof ArticlesCatchDeepfakeFraudLayeredIdentityVerificationRoute
+  '/articles/customer-journey-analytics': typeof ArticlesCustomerJourneyAnalyticsRoute
   '/articles/is-ai-going-to-kill-saas': typeof ArticlesIsAiGoingToKillSaasRoute
   '/articles/know-your-agent-agentic-commerce': typeof ArticlesKnowYourAgentAgenticCommerceRoute
   '/articles/pig-butchering-scams-identity-verification': typeof ArticlesPigButcheringScamsIdentityVerificationRoute
@@ -82,6 +91,7 @@ export interface FileRoutesById {
   '/work': typeof WorkRoute
   '/articles/aml-fines-weak-verification': typeof ArticlesAmlFinesWeakVerificationRoute
   '/articles/catch-deepfake-fraud-layered-identity-verification': typeof ArticlesCatchDeepfakeFraudLayeredIdentityVerificationRoute
+  '/articles/customer-journey-analytics': typeof ArticlesCustomerJourneyAnalyticsRoute
   '/articles/is-ai-going-to-kill-saas': typeof ArticlesIsAiGoingToKillSaasRoute
   '/articles/know-your-agent-agentic-commerce': typeof ArticlesKnowYourAgentAgenticCommerceRoute
   '/articles/pig-butchering-scams-identity-verification': typeof ArticlesPigButcheringScamsIdentityVerificationRoute
@@ -93,6 +103,7 @@ export interface FileRouteTypes {
     | '/work'
     | '/articles/aml-fines-weak-verification'
     | '/articles/catch-deepfake-fraud-layered-identity-verification'
+    | '/articles/customer-journey-analytics'
     | '/articles/is-ai-going-to-kill-saas'
     | '/articles/know-your-agent-agentic-commerce'
     | '/articles/pig-butchering-scams-identity-verification'
@@ -102,6 +113,7 @@ export interface FileRouteTypes {
     | '/work'
     | '/articles/aml-fines-weak-verification'
     | '/articles/catch-deepfake-fraud-layered-identity-verification'
+    | '/articles/customer-journey-analytics'
     | '/articles/is-ai-going-to-kill-saas'
     | '/articles/know-your-agent-agentic-commerce'
     | '/articles/pig-butchering-scams-identity-verification'
@@ -111,6 +123,7 @@ export interface FileRouteTypes {
     | '/work'
     | '/articles/aml-fines-weak-verification'
     | '/articles/catch-deepfake-fraud-layered-identity-verification'
+    | '/articles/customer-journey-analytics'
     | '/articles/is-ai-going-to-kill-saas'
     | '/articles/know-your-agent-agentic-commerce'
     | '/articles/pig-butchering-scams-identity-verification'
@@ -121,6 +134,7 @@ export interface RootRouteChildren {
   WorkRoute: typeof WorkRoute
   ArticlesAmlFinesWeakVerificationRoute: typeof ArticlesAmlFinesWeakVerificationRoute
   ArticlesCatchDeepfakeFraudLayeredIdentityVerificationRoute: typeof ArticlesCatchDeepfakeFraudLayeredIdentityVerificationRoute
+  ArticlesCustomerJourneyAnalyticsRoute: typeof ArticlesCustomerJourneyAnalyticsRoute
   ArticlesIsAiGoingToKillSaasRoute: typeof ArticlesIsAiGoingToKillSaasRoute
   ArticlesKnowYourAgentAgenticCommerceRoute: typeof ArticlesKnowYourAgentAgenticCommerceRoute
   ArticlesPigButcheringScamsIdentityVerificationRoute: typeof ArticlesPigButcheringScamsIdentityVerificationRoute
@@ -156,6 +170,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArticlesCatchDeepfakeFraudLayeredIdentityVerificationRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/articles/customer-journey-analytics': {
+      id: '/articles/customer-journey-analytics'
+      path: '/articles/customer-journey-analytics'
+      fullPath: '/articles/customer-journey-analytics'
+      preLoaderRoute: typeof ArticlesCustomerJourneyAnalyticsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/articles/is-ai-going-to-kill-saas': {
       id: '/articles/is-ai-going-to-kill-saas'
       path: '/articles/is-ai-going-to-kill-saas'
@@ -186,6 +207,7 @@ const rootRouteChildren: RootRouteChildren = {
   ArticlesAmlFinesWeakVerificationRoute: ArticlesAmlFinesWeakVerificationRoute,
   ArticlesCatchDeepfakeFraudLayeredIdentityVerificationRoute:
     ArticlesCatchDeepfakeFraudLayeredIdentityVerificationRoute,
+  ArticlesCustomerJourneyAnalyticsRoute: ArticlesCustomerJourneyAnalyticsRoute,
   ArticlesIsAiGoingToKillSaasRoute: ArticlesIsAiGoingToKillSaasRoute,
   ArticlesKnowYourAgentAgenticCommerceRoute:
     ArticlesKnowYourAgentAgenticCommerceRoute,

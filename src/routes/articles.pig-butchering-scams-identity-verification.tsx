@@ -1,10 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Nav } from "@/components/site/Nav";
 import pigButcheringImg from "@/assets/pig-butchering.png";
+import scamFlowImg from "@/assets/pig-butchering-flow.jpg";
 
-const TITLE = "Pig Butchering Scams Explained: How Continuous Identity Verification Helps";
+const TITLE = "Pig Butchering Scams Explained: 4 Red Flags and 4 Controls";
 const DESCRIPTION =
-  "How pig butchering scams work, why deepfakes and agentic AI make them harder to detect, and how continuous identity verification helps platforms prevent fraud.";
+  "A six-stage scam playbook, three real victim stories, four red flags, and four practical controls platforms can use to curb pig butchering scams.";
 
 export const Route = createFileRoute("/articles/pig-butchering-scams-identity-verification")({
   head: () => ({
@@ -61,23 +62,22 @@ function ArticlePage() {
           <p className="eyebrow">Educational Guide · 2026</p>
           <h1 className="display-type mt-4 text-4xl leading-tight sm:text-5xl">{TITLE}</h1>
           <p className="mt-5 text-sm text-muted-foreground">
-            By Ezekiel Dada — Identity Verification &amp; Fraud Prevention Writer
+            By Ezekiel Dada
           </p>
+          <figure className="mt-8">
+            <img
+              src={pigButcheringImg}
+              alt="Scam symbol on a stern-looking pig"
+              loading="lazy"
+              className="w-full rounded-xl border border-border object-cover"
+            />
+          </figure>
 
           <div className="mt-12 space-y-6 text-base leading-relaxed text-muted-foreground">
             <p>
               A pig butchering scam can start with a simple message on a dating app. But by the time
               money changes hands, it may have passed through multiple platforms.
             </p>
-
-            <figure className="my-12">
-              <img
-                src={pigButcheringImg}
-                alt="How a pig butchering scam unfolds from first contact to financial loss"
-                loading="lazy"
-                className="w-full rounded-xl border border-border object-cover"
-              />
-            </figure>
 
             <p>
               The scale of the crime is just too big to ignore. The{" "}
@@ -89,14 +89,9 @@ function ArticlePage() {
               amounting to more than $12 billion.
             </p>
             <p>
-              For dating apps, crypto exchanges, fintech platforms, and other services where users
-              create accounts whether for communication or transaction, it’s become more important
-              than ever to have strict identity checks.
-            </p>
-            <p>
-              In this article, we will examine how pig butchering scams work, why deepfake and AI
-              agents are making them harder to detect, and how layered identity verification can
-              help platforms identify fraudulent accounts before it’s too late.
+              In this article, we will examine how a pig butchering scam works, what real-life
+              victims went through, why the scam is harder to detect, notable red flags, and
+              preventive measures to stop it.
             </p>
 
             <H2>TL;DR</H2>
@@ -118,12 +113,7 @@ function ArticlePage() {
                 manipulated identity documents, and unsolicited investment advice.
               </li>
               <li>
-                Identity verification is an early intervention point. Document authentication,
-                liveness detection, and biometric matching can help establish whether a person’s
-                identity corresponds.
-              </li>
-              <li>
-                Verification should not stop at signups. Behavioral monitoring and risk-based
+                Verification should not stop at sign-ups. Behavioral monitoring and risk-based
                 re-verification can help identify accounts that become suspicious after onboarding.
               </li>
             </ul>
@@ -139,25 +129,28 @@ function ArticlePage() {
               Plate. The scammer sees the target as a “pig” that’s metaphorically fattened with a
               fake relationship and then “butchered” for their money.
             </p>
+            <p>In a pig butchering scam, the scammer spends time creating a relationship and building trust. They don’t ask for immediate help.</p>
             <p>
-              This scam is different from traditional fraud where the scammer immediately asks for
-              money. In a pig butchering scam, the scammer spends time creating a relationship and
-              building trust. The target isn’t asked for any help. If at all, the scammer offers some
-              help to gain credibility.
-            </p>
-            <p>
-              Mind you, the scammer may pose as anyone. A lover, pornstar, businessperson, successful
+              Mind you, the scammer can pose as anyone. A lover, pornstar, businessperson, successful
               investor, government official, or even someone who has connections with influential
               people.
             </p>
 
             <H2>Step-by-Step Process of How the Pig Butchering Scam Works</H2>
+            <figure className="my-12">
+              <img
+                src={scamFlowImg}
+                alt="Six-stage flow of a pig butchering scam."
+                loading="lazy"
+                className="w-full rounded-xl border border-border object-contain"
+              />
+            </figure>
             <p>
               To understand why this scam is so prevalent, you need to know the common playbook
               scammers use:
             </p>
 
-            <H3>1. Initial Contact</H3>
+            <H3>Initial Contact</H3>
             <p>
               The scammer creates a fake account and initiates contact through a dating app, social
               media platform, or a “wrong text message”. They often do this after lurking around to
@@ -169,7 +162,7 @@ function ArticlePage() {
               familiar before a direct conversation.
             </p>
 
-            <H3>2. Trust Building</H3>
+            <H3>Trust Building</H3>
             <p>
               The scammer doesn’t rush into the investment pitch. Instead, they spend weeks or months
               establishing and nurturing a relationship. They communicate regularly and share deep,
@@ -180,7 +173,7 @@ function ArticlePage() {
               victim knows rather than a cold investment pitch.
             </p>
 
-            <H3>3. The Investment Opportunity</H3>
+            <H3>The Investment Opportunity</H3>
             <p>
               Once trust &amp; vulnerability are established, the scammer introduces an investment
               opportunity—usually cryptocurrency or another high-return scheme.
@@ -191,17 +184,18 @@ function ArticlePage() {
               show screenshots of significant gains on their portfolio.
             </p>
 
-            <H3>4. The First Investment</H3>
+            <H3>The First Investment</H3>
             <p>
               The scammer shares a professional-looking crypto platform with the target. The platform
-              looks authentic, with real-time price charts, customer support, and even a demo account.
+              looks authentic, with real-time price charts, customer support, and a demo account.
             </p>
             <p>
-              After the target makes the first deposit, they get to withdraw their profit. This
-              convinces them that the investment is real and removes any uncertainty they might have.
+              After the target makes the first deposit, they withdraw their profit. Scammers do
+              this to convince them that the investment is real, which removes any uncertainty they
+              might have.
             </p>
 
-            <H3>5. Higher Deposits</H3>
+            <H3>Higher Deposits</H3>
             <p>
               After the first withdrawal, the scammer advises a larger investment. Encouraged by the
               first transaction, the victim deposits a lot more money. Some people even liquidate
@@ -217,23 +211,23 @@ function ArticlePage() {
               wanted to cut his food money to invest more.
             </p>
 
-            <H3>6. The Butcher</H3>
+            <H3>The Butcher</H3>
             <p>
-              This is when the money disappears. The victim tries to withdraw the funds (or profit),
-              but encounters a problem. They may be told to pay taxes, processing fees, or other
-              charges before the withdrawal can be completed.
+              This is when the money disappears. The victim tries to withdraw their money, but
+              encounters a problem. They may be told to pay taxes, processing fees, or other charges
+              before the withdrawal can be completed.
             </p>
             <p>
-              However, the demand continues until the victim runs out of money or realizes the
+              The demand continues until the victim runs out of money or realizes the
               investment was fabricated. The scammer then disappears, blocks the victim, or abandons
               the account.
             </p>
 
-            <H2>Real-Life Cases Where Weak Identity Checks Became a Fraud Enabler</H2>
-            <p>These are real-life cases of people who fell to the pig butchering scam.</p>
+            <H2>Real-Life Cases of Three Victims</H2>
+            <p>These are real-life cases of people who fell for the pig butchering scam:</p>
 
             <H3>
-              1. <A href="https://www.abc.net.au/news/2022-11-07/pig-butchering-crypto-romance-investment-scams/101606644">Anthony — Lost $240,850 After a Two-month Relationship</A>
+              <A href="https://www.abc.net.au/news/2022-11-07/pig-butchering-crypto-romance-investment-scams/101606644">Anthony — Lost $240,850 After a Two-month Relationship</A>
             </H3>
             <p>
               The conversation started when Michelle messaged Anthony (a 48-year-old single father)
@@ -255,12 +249,12 @@ function ArticlePage() {
               In the next six weeks, he increased his investment to $240,850.
             </p>
             <p>
-              Over time, he was unable to withdraw his funds, was locked out of his account, and was
-              unable to reach Michelle.
+              Months later, he was unable to withdraw his funds, was locked out of his account, and
+              was unable to reach Michelle.
             </p>
 
             <H3>
-              2. <A href="https://open.spotify.com/episode/2zLjm1cIowRXzaI7Of2A7V?si=DWo0iOANS3eAD_hcD_JYNw">Carina — Lost 122,000 and Investigated the Blockchain Herself</A>
+              <A href="https://open.spotify.com/episode/2zLjm1cIowRXzaI7Of2A7V?si=DWo0iOANS3eAD_hcD_JYNw">Carina — Lost 122,000 and Investigated the Blockchain Herself</A>
             </H3>
             <p>
               She met a man on Bumble, called Heaven. He asked that they move the conversation to
@@ -288,13 +282,13 @@ function ArticlePage() {
               picture of her ID. Again, she did. She invested $18K, and Heaven gave her $9K.
             </p>
             <p>
-              All of these didn’t get her her money back. After receiving little assistance from the
+              All of this didn’t get her her money back. After receiving little assistance from the
               authorities, she began investigating the transactions herself. She eventually traced
               the funds to a scam group in Thailand.
             </p>
 
             <H3>
-              3. <A href="https://www.businessinsider.com/romance-scam-cost-retirement-savings-2026-6?r=US&IR=T">Jackie — Lost Approximately $900,000</A>
+              <A href="https://www.businessinsider.com/romance-scam-cost-retirement-savings-2026-6?r=US&IR=T">Jackie — Lost Approximately $900,000</A>
             </H3>
             <p>
               Jackie, 61, was preparing for retirement when she joined a dating site. She met a man,
@@ -308,12 +302,12 @@ function ArticlePage() {
             <p>
               Jackie started by investing $40,000 from her 401(K). The supposed crypto account showed
               increasing returns, and Brad sent her screenshots of what appeared to be his own account
-              containing millions of dollars. This helped convince her that the investment was
-              legitimate.
+              containing millions of dollars. He said he wanted her to catch up with him. She loved
+              the idea.
             </p>
             <p>
               She eventually transferred substantial portions of her retirement savings and took out
-              a home-equity loan. In total, she lost approximately $900,000.
+              a home-equity loan. In the end, she lost approximately $900,000.
             </p>
 
             <H2>Why Pig Butchering Scams Are Harder to Detect in 2026</H2>
@@ -322,7 +316,7 @@ function ArticlePage() {
               detect in 2026.
             </p>
 
-            <H3>1. Deepfake Technology</H3>
+            <H3>Deepfake Technology</H3>
             <p>
               While the tactic is the same as always, the technology available to scammers has
               improved. Deepfake technology can produce synthetic faces, voices, and video content
@@ -340,62 +334,65 @@ function ArticlePage() {
               Many victims say: “I’ve seen the person on video call. They are real.” Whereas the
               person they saw wasn’t real.
             </p>
-
-            <H3>2. Agentic AI</H3>
             <p>
-              Scammers are also using agentic AI to reach a lot of victims. Humans have a natural
-              limit to how many conversations they can maintain per time, so they now use automated
-              systems to handle more interactions. This helps to personalize messages and maintain
-              conversations across a much larger pool of targets.
+              When the FBI’s Operation Level Up contacted more than 4,300 victims of investment
+              scams, <A href="https://www.nextgov.com/cybersecurity/2025/02/fbi-notified-over-4300-victims-pig-butchering-crypto-scams-past-year/402988/">about 76% did not know they were being scammed</A>.
+            </p>
+
+            <H3>Agentic AI</H3>
+            <p>Scammers are also using agentic AI to reach a lot of victims.</p>
+            <p>
+              They have a natural limit to how many conversations they can maintain per time, so
+              they now use automated systems to handle more interactions. This helps to personalize
+              messages and maintain conversations across a much larger pool of targets.
             </p>
             <p>
               A scammer who once had to choose between dozens of conversations can now manage far
-              more, while tailoring each message to individual targets. This increases the volume of
-              accounts and interactions that safety teams have to assess, making account review
-              increasingly difficult.
+              more, while tailoring each message to individual targets.
             </p>
+            <p>This increases the volume of accounts and interactions that safety teams have to assess, making account review increasingly difficult.</p>
 
-            <H2>Red Flags Platforms Should Monitor at Scale</H2>
+            <H2>4 Red Flags to Monitor at Scale</H2>
             <p>
               No single signal proves that an account is fraudulent. You have to combine identity,
               device, behavioral, and transactional signals to identify patterns that individuals
               would easily not spot.
             </p>
 
-            <H3>1. Reused or Mismatched Profile Photos</H3>
+            <H3>Reused or Mismatched Profile Photos</H3>
             <p>
               A profile photo that appears on multiple unrelated accounts or websites can indicate
               impersonation or a fabricated identity.
             </p>
 
-            <H3>2. Device and Location Inconsistencies</H3>
+            <H3>Device and Location Inconsistencies</H3>
             <p>
               An account claiming to belong to someone in one location but repeatedly logging in
               from unrelated countries or showing unusual device patterns.
             </p>
 
-            <H3>3. Low-quality or Manipulated Identity Documents</H3>
+            <H3>Low-quality or Manipulated Identity Documents</H3>
             <p>
               Blurry documents, inconsistent information, altered fields, suspicious image
               artifacts, or repeated verification attempts can indicate identity manipulation.
             </p>
 
-            <H3>4. Unsolicited Investment Advice</H3>
+            <H3>Unsolicited Investment Advice</H3>
             <p>
               A sudden shift from ordinary conversation to cryptocurrency, investment opportunities,
               or requests to move communication off the platform.
             </p>
 
-            <H2>How Platforms Can Curb Pig Butchering Scam</H2>
+            <H2>4 Controls that Work</H2>
             <p>
-              Follow these recommendations, and you’d be steps ahead in putting a stop to pig
+              Follow these recommendations, and you’ll be steps ahead in putting a stop to pig
               butchering scams on your platform:
             </p>
 
-            <H3>1. Layered Verification at Onboarding</H3>
+            <H3>Layered Verification at Onboarding</H3>
             <p>
-              Have different stages of document authentication, biometric matching, and liveness
-              detection to scan out risk profiles and{" "}
+              Have different stages of document authentication, biometric matching, liveness
+              detection, and step-up verification to scan for risk profiles and{" "}
               <A href="https://blog.clarityverify.com/how-to-detect-ai-generated-images/">
                 detect AI-generated images
               </A>
@@ -403,14 +400,14 @@ function ArticlePage() {
               account.
             </p>
 
-            <H3>2. Monitor Users Behaviors After Onboarding</H3>
+            <H3>Monitor Users' Behaviors After Onboarding</H3>
             <p>
               Integrate identity signals with device intelligence, behavioral analytics, account
               activity, and other fraud indicators. Escalate accounts when several signals point
               toward increased risk.
             </p>
 
-            <H3>3. Create Clear Reporting and Escalation Paths</H3>
+            <H3>Create Clear Reporting and Escalation Paths</H3>
             <p>
               Users should have an obvious way to report suspected scam accounts, suspicious
               investment requests, impersonation, and other harmful behavior. The reports should go
@@ -418,12 +415,12 @@ function ArticlePage() {
               support queue.
             </p>
 
-            <H3>4. Add a Reverse Search Function to Your Platform</H3>
+            <H3>Add a Reverse Search Function to Your Platform</H3>
             <p>
               Integrate a reverse search function like{" "}
-              <A href="https://www.clarityverify.com/">ClarityVerify</A> that lets users search people
-              by their name, phone number, photo, or email address. It can give them a detailed report
-              of every publicly available information about the person.
+              <A href="https://www.clarityverify.com/">ClarityVerify</A> that lets users search for
+              people by their name, phone number, photo, or email address. It can give them a
+              detailed report of all publicly available information about the person.
             </p>
 
             <H2>Conclusion</H2>
@@ -431,30 +428,30 @@ function ArticlePage() {
               Pig butchering scams work because the scammers strategically crawl their way into the
               hearts of their victims. And as new technology enables these fraudulent acts, it’s
               become essential that platforms don’t rely solely on onboarding verification or trust
-              between users. There’s the need for continuous monitoring and integration of a reverse
+              between users. There’s a need for continuous monitoring and integration of a reverse
               search service like ClarityVerify to curb these activities.
             </p>
 
             <H2>FAQ</H2>
-            <H3>1. Is money lost in a pig butchering scam recoverable?</H3>
+            <H3>Is money lost in a pig butchering scam recoverable?</H3>
             <p>
-              Recovery is difficult and rare. You should in fact be cautious of recovery services
+              Recovery is difficult and rare. You should, in fact, be cautious of recovery services
               that charge upfront fees to recover lost money. Financial scams should always be
               reported to the authorities.
             </p>
 
-            <H3>2. Why don’t video calls prove someone is real anymore?</H3>
+            <H3>Why don’t video calls prove someone is real anymore?</H3>
             <p>
               AI-generated deepfake technology has advanced enough to convincingly fake a live video
               call, meaning video verification alone is not a reliable way to confirm someone’s
               identity.
             </p>
 
-            <H3>3. How can platforms prevent pig butchering scams?</H3>
+            <H3>Won’t post-signup monitoring annoy real users?</H3>
             <p>
-              Platforms can reduce risk by ensuring document verification, biometric matching, and
-              liveness detection at account signup, combined with continuous behavioral monitoring
-              and integration of a reverse search service.
+              Only if it hits everyone. Step-up checks should fire when signals stack up, such as a
+              new account, investment talk, or a request to move off-platform. Most users will never
+              see them.
             </p>
           </div>
 

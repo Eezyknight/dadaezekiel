@@ -3,7 +3,16 @@ import { Nav } from "@/components/site/Nav";
 
 const work: { title: string; outlet: string; kind: string; year: string; excerpt: string; to?: string; link?: string }[] = [
   {
-    title: "Billions in AML Fines: What 2025-2026 Enforcement Actions Reveal About Weak Verification",
+    title: "What Is Customer Journey Analytics and How It Impacts Your Business",
+    outlet: "Self-Published",
+    kind: "Product-Focused Blog",
+    year: "2026",
+    excerpt:
+      "A practical guide to customer journey analytics, its business benefits, five implementation questions, and real-world examples from Coca-Cola, Spotify, and Starbucks.",
+    to: "/articles/customer-journey-analytics",
+  },
+  {
+    title: "Four AML Fines: What 2025-2026 Enforcement Actions Reveal",
     outlet: "Self-Published",
     kind: "Case Study",
     year: "2026",
@@ -57,12 +66,12 @@ const work: { title: string; outlet: string; kind: string; year: string; excerpt
     to: "/articles/catch-deepfake-fraud-layered-identity-verification",
   },
   {
-    title: "Pig Butchering Scams Explained: How Identity Verification Helps",
+    title: "Pig Butchering Scams Explained: 4 Red Flags and 4 Controls",
     outlet: "Self-Published",
     kind: "Educational Guide",
     year: "2026",
     excerpt:
-      "How pig butchering scams work, why deepfakes and AI agents are making them harder to detect, and how layered identity verification helps platforms stop fraud early.",
+      "A six-stage scam playbook, three real victim stories, four red flags, and four practical controls platforms can use to curb pig butchering scams.",
     to: "/articles/pig-butchering-scams-identity-verification",
   },
 ];
@@ -70,17 +79,17 @@ const work: { title: string; outlet: string; kind: string; year: string; excerpt
 export const Route = createFileRoute("/work")({
   head: () => ({
     meta: [
-      { title: "Ezekiel Dada — SaaS, AI & Cybersecurity Writer" },
+      { title: "Ezekiel Dada — SaaS & Finance Writer" },
       {
         name: "description",
         content:
-          "I write for the companies building the software, AI, and security products individuals & businesses depend on. That includes SaaS platforms, AI tools, and cybersecurity solutions.",
+          "I write for the companies building the software and financial products individuals & businesses depend on. That includes SaaS platforms, financial compliance tools, and fraud prevention solutions.",
       },
       { property: "og:title", content: "Selected Work — Ezekiel Dada" },
       {
         property: "og:description",
         content:
-          "I write for the companies building the software, AI, and security products individuals & businesses depend on. That includes SaaS platforms, AI tools, and cybersecurity solutions.",
+          "I write for the companies building the software and financial products individuals & businesses depend on. That includes SaaS platforms, financial compliance tools, and fraud prevention solutions.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://dadaezekiel.lovable.app/work" },
